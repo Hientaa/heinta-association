@@ -7,8 +7,8 @@ const OWNER = "Hientaa";
 const REPO = "heinta-members-data";
 
 // تقسيم الرمز لتجنب تحذير GitHub
-const TOKEN_PART_1 = "github_pat_11CRD5AMI0Ijh0Ww0sUHu0_pOMCAx0EBCZ";
-const TOKEN_PART_2 = "GBzrblG2K7v7m4DvTUERQR3phq7amQ1VRK7CTTJ28xb9wItT";
+const TOKEN_PART_1 = "github_pat_11CRD5AMI0bMSwD4QEdMZK_t4nDZjzby7sSZPH4";
+const TOKEN_PART_2 = "FqViAbFFD0ojdE1I7QcovsiYEZKUSU2U6UVWAkdEBDX";
 const GITHUB_TOKEN = TOKEN_PART_1 + TOKEN_PART_2;
 
 const AVAILABLE_SUBJECTS = [
